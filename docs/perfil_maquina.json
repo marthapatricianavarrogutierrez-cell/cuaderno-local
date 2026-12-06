@@ -1,0 +1,16 @@
+{
+  "sistema": "Windows 11 (10.0.26300)",
+  "python": "3.14.3",
+  "cpu": "AMD Ryzen 7 5700U with Radeon Graphics",
+  "nucleos": "8",
+  "hilos": "16",
+  "gpu": "AMD Radeon(TM) Graphics",
+  "ram_gb": 15.3,
+  "npu": "no detectada",
+  "openvino": "2026.5.0",
+  "dispositivos_openvino": {
+    "CPU": "AMD Ryzen 7 5700U with Radeon Graphics         ",
+    "GPU.0": "gfx90c (iGPU)",
+    "GPU.1": "AMD Radeon(TM) Graphics (iGPU)"
+  }
+}

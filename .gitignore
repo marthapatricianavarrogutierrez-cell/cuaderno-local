@@ -1,0 +1,19 @@
+# Secretos y entorno local (el agente no usa llaves, pero por si acaso)
+.env
+*.env
+!env_example
+
+# Modelos: NO se distribuyen; se descargan y convierten (README paso 3)
+modelos/
+*.bin
+*.safetensors
+
+# Logs y resultados pueden contener datos de estudiantes
+logs/
+salidas/
+
+# Entornos y cachés
+.venv/
+__pycache__/
+*.pyc
+dist/

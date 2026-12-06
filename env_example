@@ -1,0 +1,8 @@
+# Copia este archivo como .env sólo si necesitas cambiar algo. El agente NO usa llaves de API.
+
+# Carpeta del modelo convertido (por defecto modelos/qwen3-vl-2b-int4-ov)
+CUADERNO_MODELO=modelos/qwen3-vl-2b-int4-ov
+
+# codigo = la calificación la calcula el código (mitigación activa, valor por defecto)
+# modelo = la decide el modelo (sólo para reproducir la evaluación "antes")
+CUADERNO_MODO_CALIFICACION=codigo

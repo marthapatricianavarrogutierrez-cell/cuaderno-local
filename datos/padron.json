@@ -1,0 +1,9 @@
+{
+  "descripcion": "Padrón SINTÉTICO para pruebas. Ningún nombre corresponde a una persona real. El correo de cada estudiante se toma de la variable de entorno indicada (por defecto CORREO_PRUEBAS, la cuenta de pruebas de la docente).",
+  "grupo": "Taller de Matemáticas · grupo de prueba",
+  "estudiantes": [
+    {"nombre": "Yuridia Valderrama Muñoz", "variable_correo": "CORREO_PRUEBAS"},
+    {"nombre": "Tomás Ibarra Lechuga", "variable_correo": "CORREO_PRUEBAS"},
+    {"nombre": "Renata Solís Quiroz", "variable_correo": "CORREO_PRUEBAS"}
+  ]
+}

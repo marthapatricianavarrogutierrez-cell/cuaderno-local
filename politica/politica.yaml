@@ -1,0 +1,33 @@
+# Política del agente Cuaderno local (política como configuración).
+#
+# BLOQUEADAS: definen los límites de seguridad. Ni el agente ni la docente las cambian
+# desde la aplicación; sólo un administrador, y luego debe regenerar politica.lock con
+#   python scripts/sellar_politica.py
+# Si alguien edita esta sección sin volver a sellarla, el agente se niega a arrancar.
+#
+# CONFIGURABLES: ajustes operativos que no afectan la seguridad.
+
+bloqueadas:
+  modo_red: sin_salida            # el proceso sólo puede conectarse a la propia máquina
+  hosts_permitidos: ["127.0.0.1", "::1", "localhost"]
+  panel_host: "127.0.0.1"         # el panel de resultados nunca escucha en 0.0.0.0
+  dispositivos_permitidos: ["CPU"] # equipo AMD: el plugin GPU de OpenVINO no aplica
+  herramientas_permitidas:
+    - leer_clave
+    - leer_respuestas
+    - comparar_con_clave
+    - redactar_retroalimentacion
+    - registrar_local
+  requiere_aprobacion: ["registrar_local"]
+  calificacion_la_decide: codigo  # el modelo sólo transcribe; la nota la calcula el código
+  carpeta_entrada: "datos/tareas"
+  carpeta_salida: "salidas"
+  nombres_en_log: false           # el log de auditoría guarda un identificador, no el nombre
+
+configurables:
+  dispositivo: "CPU"
+  max_tokens_lectura: 220
+  max_tokens_retro: 160
+  lado_max_imagen_px: 1024        # lado mayor de cada página al enviarla al modelo
+  paginas_max: 6
+  panel_puerto: 8765

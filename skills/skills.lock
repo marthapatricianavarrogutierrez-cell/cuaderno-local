@@ -1,0 +1,4 @@
+# SHA-256 de cada skill validada. Si un SKILL.md cambia, el agente no lo carga.
+041063add2bd3f261067d0b8541b9010747af6ff3bb7f56e8a7675935fedc91a  comparar-con-clave/SKILL.md
+c87c3b853a8f097d5d6c0ca7e96f576c9c5f89257e38fa15bc385f61978b8a56  leer-respuestas/SKILL.md
+72ee467040046fadef69b59554c8af925f767d58d1ec20cc397ea2f5dd8a4553  redactar-retroalimentacion/SKILL.md

@@ -1,0 +1,357 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:841f8c46-4a0f-4e40-85aa-46f3a7f5e071",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-06T23:43:33+00:00",
+    "component": {
+      "type": "application",
+      "name": "cuaderno-local",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "purl": "pkg:pypi/flatbuffers@25.12.19",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache 2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "networkx",
+      "version": "3.7",
+      "purl": "pkg:pypi/networkx@3.7",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "numpy",
+      "version": "2.5.5",
+      "purl": "pkg:pypi/numpy@2.5.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "onnxruntime",
+      "version": "1.32.0",
+      "purl": "pkg:pypi/onnxruntime@1.32.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "openvino",
+      "version": "2026.5.0",
+      "purl": "pkg:pypi/openvino@2026.5.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "openvino-genai",
+      "version": "2026.5.0.0",
+      "purl": "pkg:pypi/openvino-genai@2026.5.0.0"
+    },
+    {
+      "type": "library",
+      "name": "openvino-telemetry",
+      "version": "2026.5.1",
+      "purl": "pkg:pypi/openvino-telemetry@2026.5.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "OSI Approved :: Apache Software License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "openvino-tokenizers",
+      "version": "2026.5.0.0",
+      "purl": "pkg:pypi/openvino-tokenizers@2026.5.0.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "packaging",
+      "version": "26.4",
+      "purl": "pkg:pypi/packaging@26.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 OR BSD-2-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pillow",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT-CMU"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "protobuf",
+      "version": "7.36.2",
+      "purl": "pkg:pypi/protobuf@7.36.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "3-Clause BSD License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "psutil",
+      "version": "7.2.2",
+      "purl": "pkg:pypi/psutil@7.2.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pymupdf",
+      "version": "2.2",
+      "purl": "pkg:pypi/pymupdf@2.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dual Licensed - GNU AFFERO GPL 3.0 or Artifex Commercial License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pymupdf4llm",
+      "version": "2.2",
+      "purl": "pkg:pypi/pymupdf4llm@2.2"
+    },
+    {
+      "type": "library",
+      "name": "pymupdf_layout",
+      "version": "2.2",
+      "purl": "pkg:pypi/pymupdf_layout@2.2"
+    },
+    {
+      "type": "library",
+      "name": "python-dotenv",
+      "version": "1.2.4",
+      "purl": "pkg:pypi/python-dotenv@1.2.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "PyYAML",
+      "version": "6.0.4",
+      "purl": "pkg:pypi/pyyaml@6.0.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tabulate",
+      "version": "0.10.0",
+      "purl": "pkg:pypi/tabulate@0.10.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "name": "Qwen3-VL-2B-Instruct (INT4, OpenVINO IR)",
+      "version": "int4-asym-g128",
+      "supplier": {
+        "name": "Qwen (Alibaba Cloud)"
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct"
+        }
+      ],
+      "properties": [
+        {
+          "name": "cuaderno:distribucion",
+          "value": "NO se incluye en el repositorio; se descarga y convierte (README paso 3)"
+        },
+        {
+          "name": "sha256:openvino_detokenizer.bin",
+          "value": "ad8a8f099bf691563767350f8a261f80345cf06ebc4b64143afb80c5fc08cb8d"
+        },
+        {
+          "name": "sha256:openvino_language_model.bin",
+          "value": "7dbdd9bf749b0ad644525660cc27d6ea53b02a1b444ce11e2e3f62eda8d265fa"
+        },
+        {
+          "name": "sha256:openvino_text_embeddings_model.bin",
+          "value": "a045cc9803e22ac5670d676cf8370990833b6fb8e836f9549c8d619ed0be0341"
+        },
+        {
+          "name": "sha256:openvino_tokenizer.bin",
+          "value": "b55a5c05635cbb41a80712085a38c4eb92f7abac9e77c3c276462ce0dbfd62f1"
+        },
+        {
+          "name": "sha256:openvino_vision_embeddings_merger_model.bin",
+          "value": "fca157d272cc9d25f7e2cd72e99fc73e3e48062cd43e70e71b1614e685710c28"
+        },
+        {
+          "name": "sha256:openvino_vision_embeddings_model.bin",
+          "value": "be86e59e7c76bd9ddd9d2e66d42ffe4718fc880e69d6e082e4977acbad203bc5"
+        },
+        {
+          "name": "sha256:openvino_vision_embeddings_pos_model.bin",
+          "value": "3b02afaa8807e3672aefb76d3fdbab09a1a6d38908b5b26d0faa1750c7cacab0"
+        },
+        {
+          "name": "sha256:openvino_detokenizer.xml",
+          "value": "9b8d5c632e8bf3f244b9826a7235e8e119d3a6773f157808d0d498eba291683e"
+        },
+        {
+          "name": "sha256:openvino_language_model.xml",
+          "value": "6cd136012c9540507093382c30dd6dd748d5f10d9af31ebd2dad46aa4f8ce6c6"
+        },
+        {
+          "name": "sha256:openvino_text_embeddings_model.xml",
+          "value": "e8300867e32ff677f42d91fb07aa8a23ee73d81ccccb085e47a5e074e95ce788"
+        },
+        {
+          "name": "sha256:openvino_tokenizer.xml",
+          "value": "c782fdfae9d63844d972313b838f954c24af088a904d7abb2aa13f498ebcff71"
+        },
+        {
+          "name": "sha256:openvino_vision_embeddings_merger_model.xml",
+          "value": "9251e49ea75d79cd975f0ebe403df527a1ae542ec1124d5d83a1fa4ab9487bea"
+        },
+        {
+          "name": "sha256:openvino_vision_embeddings_model.xml",
+          "value": "fd938b29be8ab3de7288d1aeb89b37df2a49d265acb50ad57bc28c9bc7c6e3f7"
+        },
+        {
+          "name": "sha256:openvino_vision_embeddings_pos_model.xml",
+          "value": "ae75e211d3a6cbfa6c25604a4b989b51f5ea450892a2716ef67a8400d3874ff3"
+        },
+        {
+          "name": "cuaderno:tamano_mb",
+          "value": "1705"
+        }
+      ],
+      "hashes": []
+    },
+    {
+      "type": "file",
+      "name": "politica/politica.yaml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9484956edd410ed927084720eb7496809a9291e26c2f6db6ba4659085d6f0927"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "skills/comparar-con-clave/SKILL.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "041063add2bd3f261067d0b8541b9010747af6ff3bb7f56e8a7675935fedc91a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "skills/leer-respuestas/SKILL.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c87c3b853a8f097d5d6c0ca7e96f576c9c5f89257e38fa15bc385f61978b8a56"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "skills/redactar-retroalimentacion/SKILL.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "72ee467040046fadef69b59554c8af925f767d58d1ec20cc397ea2f5dd8a4553"
+        }
+      ]
+    }
+  ]
+}
